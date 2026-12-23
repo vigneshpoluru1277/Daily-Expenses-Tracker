@@ -1,0 +1,6 @@
+{
+  "name": "ExpenseFlow",
+  "description": "Smart Expense Tracker & Management System with role-based Admin and User dashboards, automated daily/weekly/monthly/yearly reports, interactive analytics, budgets, and Excel/PDF/CSV exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
